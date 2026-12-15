@@ -1,2 +1,2 @@
 # Mon Projet
- Git partie A
+Projet réalisé dans le cadre du bootcamp Data Maroc.
